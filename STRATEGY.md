@@ -111,3 +111,5 @@ MAKEFUN_INPUT_DIR=/path/to/input MAKEFUN_OUTPUT_DIR=/path/to/output node main.ts
 Requires Node 22.18+ (native TypeScript type-stripping); on Node
 22.6–22.17 use `node --experimental-strip-types main.ts`. No
 dependencies, no network, no secrets.
+
+Validated locally before submission.
